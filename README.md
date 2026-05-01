@@ -6,7 +6,8 @@ Alongside my university studies, I actively take online courses to strengthen my
 ### 🌱 Currently learning
 - Java  
 - Python  
-- Git & GitHub  
+- C++
+- Git & GitHub
 
 ### 🎓 Level
 - Beginner (3rd semester student)
