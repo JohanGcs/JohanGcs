@@ -1,22 +1,33 @@
-## Hi, I'm Johan 👋
+# Hi, I'm Johan 👋
 
-I'm a Systems Engineering student at Universidad Distrital Francisco José de Caldas.  
-Alongside my university studies, I actively take online courses to strengthen my programming skills.
+I'm a Systems Engineering student at Universidad Distrital Francisco José de Caldas, currently building a strong foundation in software development.
 
-### 🌱 Currently learning
-- Java  
-- Python  
-- C++
+Alongside my university studies, I take online courses and work on structured programming exercises to improve my problem-solving skills and build a professional portfolio.
+
+## 🌱 Current Focus
+
+- Java
+- Object-Oriented Programming
 - Git & GitHub
+- Programming logic
+- Backend development fundamentals
 
-### 🎓 Level
-- Beginner (3rd semester student)
+## 🛠️ Technologies I'm Learning
 
-### 🚀 Goals
-- Build a strong foundation in software development  
-- Practice through courses and hands-on exercises  
-- Start creating personal projects to grow a professional portfolio  
+- Java
+- Python
+- C++
+- Git
+- GitHub
+- IntelliJ IDEA
 
-### 📌 About this profile
-This profile will evolve as I learn new technologies and start building my own projects.
+## 🚀 Goals
 
+- Build a clean and organized GitHub portfolio
+- Strengthen my programming fundamentals
+- Create personal projects that show real progress
+- Grow toward backend and software engineering
+
+## 📌 About this profile
+
+This profile documents my learning journey as I move from programming fundamentals to more complete software projects.
